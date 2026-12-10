@@ -19,6 +19,7 @@ RgGen.setup_plugin :'rggen-default-register-map' do |plugin|
     'default_register_map/register_file/offset_address',
     'default_register_map/register_file/size',
     'default_register_map/register_file/comment',
+    'default_register_map/register/interrupt',
     'default_register_map/register/name',
     'default_register_map/register/offset_address',
     'default_register_map/register/size',
